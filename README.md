@@ -46,6 +46,14 @@ The objective of this project is to transform raw retail sales data into an inte
 5. November is the highest-sales month.
 6. Consumer is the largest customer segment by sales and orders.
 
+   ## 📊 Dashboard Preview
+
+![Retail Sales Dashboard](Screenshot 2026-08-11 213126.png)
+
+## 📂 Project Files
+
+- `Retail_Sales_Dashboard.xlsx` — Interactive Excel dashboard.
+
 ## 📂 Project Files
 
 - `Retail_Sales_Dashboard.xlsx` — Interactive Excel dashboard.
