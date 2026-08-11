@@ -54,10 +54,6 @@ The objective of this project is to transform raw retail sales data into an inte
 
 - `Retail_Sales_Dashboard.xlsx` — Interactive Excel dashboard.
 
-## 📂 Project Files
-
-- `Retail_Sales_Dashboard.xlsx` — Interactive Excel dashboard.
-
 ## 💡 Skills Demonstrated
 
 - Data analysis
